@@ -22,4 +22,4 @@ To install this extension, follow these steps:
 
 ## License
 
-This project is licensed under the terms of the LICENSE file.
+This project is licensed under the terms of the Apache 2.0 License.
