@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Text Cleaner",
+  "version": "1.0",
+  "description": "Replaces emdashes, 'delve', and emoji bullet points on webpages.",
+  "action": {
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png" 
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
